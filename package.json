@@ -1,0 +1,13 @@
+{
+  "name": "@local/maple-ai",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": "./index.js"
+  },
+  "main": "./index.js",
+  "description": "图片 → 模型整理 → Illustrator 原生界面重绘",
+  "license": "MIT",
+  "repository": "github:qingfengyu153781-star/maple-ai"
+}

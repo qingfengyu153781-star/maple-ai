@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+Maple-AI-*/
+*.ai
+*.log
+.env*
